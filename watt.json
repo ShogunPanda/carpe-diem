@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schemas.platformatic.dev/@platformatic/runtime/3.80.2.json",
+  "entrypoint": "gateway",
+  "server": { "hostname": "127.0.0.1", "port": 5173 },
+  "applications": [
+    { "id": "ui", "path": "./src/client" },
+    { "id": "api", "path": "./src/api" },
+    { "id": "gateway", "path": "./src/gateway" }
+  ]
+}

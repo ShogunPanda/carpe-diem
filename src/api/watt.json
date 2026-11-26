@@ -1,0 +1,10 @@
+{
+  "module": "@platformatic/service",
+  "server": {
+    "bodyLimit": 8192,
+    "exposeHeadRoutes": false,
+    "disableRequestLogging": true,
+    "ajv": { "customOptions": { "coerceTypes": false } }
+  },
+  "plugins": { "paths": ["./index.ts"] }
+}

@@ -1,0 +1,5 @@
+{
+  "module": "@platformatic/vite",
+  "server": { "hostname": "127.0.0.1", "port": 5174 },
+  "vite": { "notFoundHandler": true, "devServer": { "strict": true } }
+}

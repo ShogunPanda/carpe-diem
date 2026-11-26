@@ -1,0 +1,54 @@
+# Meeting dates are identified in UTC, as in the TSC worksheet.
+baseUrl: https://foo.bar
+recurringDay: Wednesday
+groups:
+  Voting members:
+    aduh95: duhamelantoine1995@gmail.com
+    anonrig: yagiz@nizipli.com
+    benjamingr: benjamingr@gmail.com
+    BridgeAR: ruben@bridgewater.de
+    gireeshpunathil: gpunathi@in.ibm.com
+    jasnell: jasnell@gmail.com
+    joyeecheung: joyeec9h3@gmail.com
+    legendecas: legendecas@gmail.com
+    marco-ippolito: marcoippolito54@gmail.com
+    mcollina: matteo.collina@gmail.com
+    panva: panva.ip@gmail.com
+    RafaelGSS: rafael.nunu@hotmail.com
+    RaisinTen: raisinten@gmail.com
+    richardlau: richard.lau@ibm.com
+    ronag: ronagy@icloud.com
+    ruyadorno: ruy@vlt.sh
+    ShogunPanda: paolo@cowtech.it
+    targos: targos@protonmail.com
+    tniessen: tniessen@tnie.de
+  Regular members:
+    BethGriggs: bethanyngriggs@gmail.com
+    bnoordhuis: info@bnoordhuis.nl
+    ChALkeR: chalkerx@gmail.com
+    codebytere: shelley.vohr@gmail.com
+    cjihrig: cjihrig@gmail.com
+    danbev: daniel.bevenius@gmail.com
+    danielleadams: adamzdanielle@gmail.com
+    fhinkel: franziska.hinkelmann@gmail.com
+    gabrielschulhof: gabrielschulhof@gmail.com
+    mscdex: mscdex@mscdex.net
+    mhdawson: midawson@redhat.com
+    rvagg: r@va.gg
+    TimothyGu: timothygu99@gmail.com
+    Trott: rtrott@gmail.com
+    MoLow: moshe@atlow.co.il
+    GeoffreyBooth: webadmin@geoffreybooth.com
+  Emeriti:
+    thefourtheye: thechargingvolcano@gmail.com
+    evanlucas: evanlucas@me.com
+    indutny: fedor@indutny.com
+    ofrobots: ofrobots@google.com
+    joshgav: josh.gavant@outlook.com
+    piscisaureus: bertbelder@gmail.com
+    nebrius: bryan@nebri.us
+    shigeki: ohtsu@ohtsu.org
+    trevnorris: trev.norris@gmail.com
+    gibfahn: gibfahn@gmail.com
+    apapirovski: apapirovski@mac.com
+    MylesBorins: myles.borins@gmail.com
