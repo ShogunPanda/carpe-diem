@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "carpe-diem",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "send_metrics": false,
+  "main": "./src/server/index.ts",
+  "r2_buckets": [
+    {
+      "binding": "AVAILABILITY_BUCKET",
+      "bucket_name": "carpe-diem-availability"
+    }
+  ],
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/login", "/logout", "/config", "/availability"]
+  }
+}

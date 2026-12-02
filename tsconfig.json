@@ -3,6 +3,7 @@
     "target": "ESNext",
     "module": "ESNext",
     "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
     "paths": {
       "#ui/*": ["./node_modules/@node-core/ui-components/dist/*/index.d.ts"]
     },
@@ -28,5 +29,5 @@
     "noEmit": true,
     "types": ["vite/client"]
   },
-  "include": ["src"]
+  "include": ["src/client", "src/shared", "src/server"]
 }

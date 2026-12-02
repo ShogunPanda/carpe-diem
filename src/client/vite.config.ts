@@ -1,3 +1,4 @@
+import { cloudflare } from '@cloudflare/vite-plugin'
 import tailwindcss from '@tailwindcss/vite'
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
@@ -15,10 +16,18 @@ export default defineConfig({
   server: {
     allowedHosts: ['.plt.local'],
     fs: {
-      allow: ['.', '../shared/models.ts', '../../node_modules'].map(path => fileURLToPath(new URL(path, import.meta.url)))
+      // The Worker imports server modules and the roster outside the client root.
+      allow: [fileURLToPath(new URL('../..', import.meta.url))]
     }
   },
   resolve: { alias: uiAliases },
-  plugins: [tailwindcss()],
+  plugins: [
+    tailwindcss(),
+    cloudflare({
+      configPath: fileURLToPath(new URL('../../wrangler.jsonc', import.meta.url)),
+      persistState: { path: fileURLToPath(new URL('../../.wrangler/state', import.meta.url)) },
+      viteEnvironment: { name: 'worker' }
+    })
+  ],
   optimizeDeps: { esbuildOptions: { alias: uiAliases } }
 })

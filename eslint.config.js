@@ -1,7 +1,7 @@
 import neostandard from 'neostandard'
 
 export default [
-  { ignores: ['**/dist/**'] },
+  { ignores: ['**/dist/**', 'src/old/**'] },
   ...neostandard({ ts: true, filesTs: ['**/*.{ts,tsx}'] }),
   {
     files: ['**/*.{ts,tsx}', '**/*.{ts,tsx}'],
